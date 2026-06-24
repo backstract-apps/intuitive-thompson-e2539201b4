@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: intuitive-thompson-e2539201b4-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: intuitive-thompson-e2539201b4
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
